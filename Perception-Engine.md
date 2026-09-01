@@ -8,12 +8,12 @@ The Perception Engine turns raw sensor streams into a shared, semantic **Scene G
 
 ```mermaid
 graph LR
-    S["Sensors\n(camera, LiDAR, IMU, ...)"] --> P[Preprocessing]
-    P --> SF["Sensor Fusion\n(EKF interface)"]
-    SF --> SLAM["SLAM & Mapping\n(pose graph)"]
-    SLAM --> SEG["Semantic Segmentation\n(object detection / labeling)"]
-    SEG --> SG["Scene Graph\nspace → frame → object → parts"]
-    SG --> OUT["Shared with Sync Engine\n(semantic data only, never raw frames)"]
+    S["Sensors (camera, LiDAR, IMU, ...)"] --> P[Preprocessing]
+    P --> SF["Sensor Fusion (EKF interface)"]
+    SF --> SLAM["SLAM and Mapping (pose graph)"]
+    SLAM --> SEG["Semantic Segmentation (object detection / labeling)"]
+    SEG --> SG["Scene Graph: space to frame to object to parts"]
+    SG --> OUT["Shared with Sync Engine (semantic data only, never raw frames)"]
 
     style S fill:#334155,color:#fff
     style SG fill:#4f46e5,color:#fff
@@ -34,12 +34,12 @@ graph LR
 
 ```mermaid
 graph TD
-    Space["Space\n(top-level coordinate frame)"]
-    Space --> FrameA["Frame\n(e.g. \"living room\")"]
-    FrameA --> ObjA["Object: chair\n(UUID, pose, tags)"]
-    FrameA --> ObjB["Object: table\n(UUID, pose, tags)"]
-    ObjB --> PartA["Part: table leg\n(UUID, relative pose)"]
-    ObjB --> PartB["Part: table top\n(UUID, relative pose)"]
+    Space["Space (top-level coordinate frame)"]
+    Space --> FrameA["Frame: living room"]
+    FrameA --> ObjA["Object: chair (UUID, pose, tags)"]
+    FrameA --> ObjB["Object: table (UUID, pose, tags)"]
+    ObjB --> PartA["Part: table leg (UUID, relative pose)"]
+    ObjB --> PartB["Part: table top (UUID, relative pose)"]
 ```
 
 ## Sensor fusion interface
@@ -58,7 +58,7 @@ classDiagram
     class NaiveLatestSampleFusion {
         +fuse(SensorSample) Pose
     }
-    class EkfFusion["EKF Fusion (production target)"] {
+    class EkfFusion {
         +fuse(SensorSample) Pose
     }
     FusionBackend <|.. NaiveLatestSampleFusion : current stub
