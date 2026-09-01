@@ -46,7 +46,7 @@ graph LR
 | 1 — Basic perception | Two users in the same room see the same detected objects update live via the scene graph |
 | 2 — Scalable sync engine | Sub-10ms local-network sync latency at 1,000-node simulated scale |
 | 3 — SDK & tooling | An external developer builds a toy AR app using only public documentation |
-| 4 — Security & identity | Every item in the [Security Model](Security-and-Threat-Model)'s "designed but not built" table moves to "implemented" |
+| 4 — Security & identity | Every item in the [Security Model](Security-Model)'s "designed but not built" table moves to "implemented" |
 | 5 — Intent Router at scale | A spoken command drives a real, safety-checked robot arm end to end |
 
 Beyond Stage 5: standardization via a neutral foundation, a hardware certification program, and enterprise support offerings.
@@ -79,7 +79,7 @@ Aether Kernel is a large, multi-language, funding-constrained research project �
 - Fill in a `TODO` in a stub module (`kernel/`, `sync-engine/`, `perception-engine/`, `intent-router/`, `sdk/*`)
 - Add unit tests to a module that doesn't have them
 - Improve or extend a doc in `docs/`
-- Report a design flaw or missing threat in the [Threat Model](Security-and-Threat-Model)
+- Report a design flaw or missing threat in the [Threat Model](Security-Model)
 
 **Setup:**
 
@@ -125,7 +125,7 @@ No. It's a rigorously structured architecture and scaffold — real module bound
 Rust for the kernel and sync engine (memory safety + performance on the security/latency-critical path), C++ for perception (interoperability with OpenCV/PCL/Isaac ROS), Python for the Intent Router (fast NLU/planning iteration, easy LLM integration), and Rust/Python/JS/C++ SDKs to cover systems, scripting, WebXR, and game/robotics-engine integration respectively.
 
 **Is raw camera/LiDAR data ever sent over the network?**
-No — by design. Only the derived semantic Scene Graph is shared, and only what the user has explicitly agreed to share. See [Security & Threat Model](Security-and-Threat-Model).
+No — by design. Only the derived semantic Scene Graph is shared, and only what the user has explicitly agreed to share. See [Security & Threat Model](Security-Model).
 
 **How do I report a security vulnerability?**
 Do **not** open a public issue — follow the private disclosure process in `SECURITY.md`. Non-sensitive design-level threats can go in a regular issue tagged `security`.
@@ -142,4 +142,4 @@ https://github.com/Ciprian-LocalPulse/aether-kernel
 
 ---
 
-*Roadmap, governance, contributing, and support information by **Ciprian Ștefan Pleșca**. See also: [Getting Started](Getting-Started) · [SDKs](SDKs) · [Security & Threat Model](Security-and-Threat-Model).*
+*Roadmap, governance, contributing, and support information by **Ciprian Ștefan Pleșca**. See also: [Getting Started](Getting-Started) · [SDKs](SDKs-and-Client-API) · [Security & Threat Model](Security-Model).*

@@ -94,4 +94,4 @@ cargo test
 
 ---
 
-*Temporal Sync Engine design by **Ciprian Ștefan Pleșca**. See [Architecture Overview](Architecture-Overview) · [Getting Started and Examples](Getting-Started-and-Examples) for the Hello-Object-Sync demo.*
+*Temporal Sync Engine design by **Ciprian Ștefan Pleșca**. See [Architecture Overview](Architecture-Overview) · [Getting Started and Examples](Getting-Started) for the Hello-Object-Sync demo.*

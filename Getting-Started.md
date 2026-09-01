@@ -4,7 +4,7 @@
 
 This page walks through cloning the repository, checking your toolchain, building every subsystem, and running the Stage 0 exit-criterion demo end to end.
 
-> **Project status.** Aether Kernel is an early-stage, funding-constrained open research project. What's here is a rigorously structured **architecture and scaffold** — real module boundaries, real build configuration, working stub implementations — not a production-ready OS. See [Roadmap](Roadmap-and-Governance) for the incremental path.
+> **Project status.** Aether Kernel is an early-stage, funding-constrained open research project. What's here is a rigorously structured **architecture and scaffold** — real module boundaries, real build configuration, working stub implementations — not a production-ready OS. See [Roadmap](Roadmap) for the incremental path.
 
 ## 1. Clone and check your environment
 
@@ -55,7 +55,7 @@ Or build and test everything in one pass — it skips (with a warning) any subsy
 
 ## 3. Run the Stage 0 demo: Hello Object Sync
 
-This is the concrete, demoable Stage 0 exit criterion from the [Roadmap](Roadmap-and-Governance): two independent processes each hold a CRDT `LwwRegister` representing a cube's position, exchange updates over the sync-engine's in-memory transport, and **converge** to the same state regardless of the order updates arrive.
+This is the concrete, demoable Stage 0 exit criterion from the [Roadmap](Roadmap): two independent processes each hold a CRDT `LwwRegister` representing a cube's position, exchange updates over the sync-engine's in-memory transport, and **converge** to the same state regardless of the order updates arrive.
 
 ```bash
 cd examples/hello-object-sync/rust-node-a
@@ -96,11 +96,11 @@ This intentionally uses the in-memory test transport, not a real network socket 
 | [`perception-engine/`](https://github.com/Ciprian-LocalPulse/aether-kernel/tree/main/perception-engine) | C++ | Sensor fusion, SLAM, semantic segmentation, scene graph |
 | [`sync-engine/`](https://github.com/Ciprian-LocalPulse/aether-kernel/tree/main/sync-engine) | Rust | CRDT-based Temporal Sync Engine over QUIC |
 | [`intent-router/`](https://github.com/Ciprian-LocalPulse/aether-kernel/tree/main/intent-router) | Python | NLU, planning (GOAP/PDDL), multi-agent coordination |
-| [`sdk/`](https://github.com/Ciprian-LocalPulse/aether-kernel/tree/main/sdk) | Rust, Python, JS/TS, C++ | Client SDKs — see [SDKs](SDKs) |
-| [`security/`](https://github.com/Ciprian-LocalPulse/aether-kernel/tree/main/security) | — | See [Security & Threat Model](Security-and-Threat-Model) |
+| [`sdk/`](https://github.com/Ciprian-LocalPulse/aether-kernel/tree/main/sdk) | Rust, Python, JS/TS, C++ | Client SDKs — see [SDKs](SDKs-and-Client-API) |
+| [`security/`](https://github.com/Ciprian-LocalPulse/aether-kernel/tree/main/security) | — | See [Security & Threat Model](Security-Model) |
 | [`examples/`](https://github.com/Ciprian-LocalPulse/aether-kernel/tree/main/examples) | Rust | This Hello Object Sync demo |
 | [`docs/`](https://github.com/Ciprian-LocalPulse/aether-kernel/tree/main/docs) | — | Whitepaper, architecture, roadmap, governance |
 
 ---
 
-*Getting Started guide by **Ciprian Ștefan Pleșca**. Next: [SDKs](SDKs) · [Security & Threat Model](Security-and-Threat-Model) · [Roadmap & Governance](Roadmap-and-Governance).*
+*Getting Started guide by **Ciprian Ștefan Pleșca**. Next: [SDKs](SDKs-and-Client-API) · [Security & Threat Model](Security-Model) · [Roadmap & Governance](Roadmap).*

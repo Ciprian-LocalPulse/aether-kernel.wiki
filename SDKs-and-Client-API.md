@@ -89,4 +89,4 @@ graph TD
 
 ---
 
-*SDK design by **Ciprian Ștefan Pleșca**. See [Architecture Overview](Architecture-Overview) · [Getting Started and Examples](Getting-Started-and-Examples) · [Roadmap](Roadmap) Stage 3.*
+*SDK design by **Ciprian Ștefan Pleșca**. See [Architecture Overview](Architecture-Overview) · [Getting Started and Examples](Getting-Started) · [Roadmap](Roadmap) Stage 3.*

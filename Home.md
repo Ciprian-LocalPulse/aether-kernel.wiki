@@ -48,10 +48,8 @@ graph TD
 | [Security Model](Security-Model) | Trust boundaries, security principles, implementation status |
 | [Threat Model](Threat-Model) | STRIDE-based threat catalogue and mitigations |
 | [Identity and DID Scheme](Identity-and-DID-Scheme) | `did:aether`, capability tokens, decentralized identity |
-| [Governance](Governance) | Current BDFL stage, target foundation model, RFC process |
-| [Roadmap](Roadmap) | Six-stage incremental implementation plan |
-| [Getting Started and Examples](Getting-Started-and-Examples) | Build instructions, the Hello-Object-Sync demo |
-| [Support and Contributing](Support-and-Contributing) | How to fund, and how to contribute technically |
+| [Roadmap & Governance](Roadmap) | Six-stage implementation plan, current BDFL governance stage, RFC process, contributing & support |
+| [Getting Started](Getting-Started) | Build instructions, the Hello-Object-Sync demo |
 
 ## Project status
 
