@@ -2,7 +2,7 @@
 
 *Part of the Aether Kernel Wiki — authored by **Ciprian Ștefan Pleșca**.*
 
-> Status: **specification only** — no resolver is implemented in the repository yet (see [Roadmap](Roadmap) Stage 4).
+> Status: **specification only** — no resolver is implemented in the repository yet (see [Roadmap and Governance](Roadmap and Governance) Stage 4).
 
 ## Method name
 
